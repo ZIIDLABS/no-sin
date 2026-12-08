@@ -6,7 +6,7 @@ Your desire is not your master. **YOU are.**
 
 Fall seven times — rise eight. That is **PRIDE.**
 
-> 👉 **[⬇️ GO TO RELEASE PAGE DIRECTLY](https://github.com/YOUR-USERNAME/NO-SIN/releases)**
+> 👉 **[⬇️ GO TO RELEASE PAGE DIRECTLY](https://github.com/ZIIDLABS/no-sin/releases)**
 
 ---
 
@@ -49,5 +49,5 @@ No excuses. No going back.
 ## 📥 Install
 
 **Android App:**
-👉 **[⬇️ DOWNLOAD FROM RELEASE PAGE DIRECTLY](https://github.com/YOUR-USERNAME/NO-SIN/releases)**
+👉 **[⬇️ DOWNLOAD FROM RELEASE PAGE DIRECTLY](https://github.com/ZIIDLABS/no-sin/releases)**
 
